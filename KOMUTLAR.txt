@@ -1,0 +1,11 @@
+ARES SESLİ KOMUTLAR (mikrofona dokunup söyleyin)
+
+Sohbet:     Merhaba Ares / Nasılsın / Adın ne / Teşekkür ederim / Neler yapabilirsin
+Bilgi:      Saat kaç / Bugün günlerden ne / Pil yüzde kaç
+Telefon:    Feneri aç / Feneri kapat / Sesi yükselt / Sesi kıs
+            Wifi ayarları / Bluetooth ayarları
+Uygulama:   WhatsApp aç / Kamera aç / Ayarlar aç / Oyunlar klasörünü aç / Ofis
+Saat:       Saat 7 30 alarm kur / 5 dakika zamanlayıcı kur
+Arama:      İnternette hava durumu ara / YouTube'da türkü ara
+            Ankara Kalesi yol tarifi / 0532 000 00 00 ara
+Rehber:     İbrahim'i ara / İbrahim'e mesaj yaz yarın geliyorum / İbrahim'e WhatsApp'tan yaz selam
